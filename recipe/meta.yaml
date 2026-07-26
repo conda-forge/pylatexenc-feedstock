@@ -1,6 +1,6 @@
 {% set name = "pylatexenc" %}
-{% set version = "2.10" %}
-{% set sha256 = "bcb859affea00b5acb25aec780620170ab9d385c8f7dc266b7237ce9f47a59fd" %}
+{% set version = "2.11" %}
+{% set sha256 = "5f622ef586dbffeb8ccd6ac210431ff0acf41d74275de179696e38006c28b862" %}
 
 package:
   name: {{ name }}
@@ -11,7 +11,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 1
+  number: 0
   script: {{ PYTHON }} -m pip install . --no-deps -vv
   noarch: python
   entry_points:
