@@ -1,6 +1,6 @@
 {% set name = "pylatexenc" %}
-{% set version = "2.11" %}
-{% set sha256 = "5f622ef586dbffeb8ccd6ac210431ff0acf41d74275de179696e38006c28b862" %}
+{% set version = "2.12" %}
+{% set sha256 = "fa3a490693f68c5e0dbfcbbec514aaca94e6616b562ac619b4098f4c3a26fa5a" %}
 
 package:
   name: {{ name }}
